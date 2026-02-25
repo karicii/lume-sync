@@ -1,0 +1,20 @@
+# Environment
+.env
+
+# Uploads (user-generated content)
+public/assets/uploads/
+
+# PHP logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+db_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
